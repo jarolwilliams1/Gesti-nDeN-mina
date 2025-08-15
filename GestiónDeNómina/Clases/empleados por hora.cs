@@ -22,16 +22,13 @@ namespace GestiónDeNómina.Clases
             Horas = hora;
         }
 
-        public void CalcularSalarioPorHora()
+        public override void CalcularSalario()
         {
             double Acobrar = SalarioPorHora * Horas;
             double Porciento = Acobrar * 0.10;
             
 
 
-            //double adicional = SalarioPorHora * 4;
-
-            // Console.WriteLine($"el salario de {Nombre + " " + Apellido} es: {Acobrar}");
 
             if (Horas >= 40)
             {

@@ -74,7 +74,7 @@ namespace GestiónDeNómina.Clases
 
                         empleados_por_hora eph = new empleados_por_hora(Nombre, Apellido, id, Horas);
 
-                        eph.CalcularSalarioPorHora();
+                        eph.CalcularSalario();
                         Console.WriteLine() ;
 
                         Console.WriteLine("presione una tecla para volver al menu..");
@@ -106,7 +106,7 @@ namespace GestiónDeNómina.Clases
 
                         empleados_por_comisión epc = new empleados_por_comisión(Nombre, Apellido, id, cantidaddeventa);
 
-                        epc.CalcularSalarioPorComision();
+                        epc.CalcularSalario();
                         Console.WriteLine();
 
                         Console.WriteLine("presione una tecla para volver al menu..");
@@ -141,7 +141,7 @@ namespace GestiónDeNómina.Clases
 
                         empleados_asalariados eas = new empleados_asalariados(Nombre, Apellido, id);
 
-                        eas.DarSalarioFijo();
+                        eas.CalcularSalario();
                         Console.WriteLine();
 
                         Console.WriteLine("presione una tecla para volver al menu..");
@@ -175,7 +175,7 @@ namespace GestiónDeNómina.Clases
 
                         empleados_asalariados_con_comisión eacc = new empleados_asalariados_con_comisión(Nombre, Apellido, id, cantidaddeventa);
 
-                        eacc.CalcularSalarioConComision();
+                        eacc.CalcularSalario();
                         Console.WriteLine();
 
                         Console.WriteLine("presione una tecla para volver al menu..");
