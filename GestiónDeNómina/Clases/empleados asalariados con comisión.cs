@@ -26,7 +26,7 @@ namespace GestiónDeNómina.Clases
 
         }
 
-        public void CalcularSalarioConComision()
+        public override void CalcularSalario()
         {
             double bonificacion = SalarioFijo * 0.10;
             double SalirioMasComision = SalarioFijo + (CantidadEnVentas * 0.30);

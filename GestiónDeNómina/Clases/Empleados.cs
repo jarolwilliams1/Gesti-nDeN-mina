@@ -12,6 +12,8 @@ namespace GestiónDeNómina.Clases
         public string? Apellido { get; set; }
         public int ID {  get; set; }
 
+        public virtual void CalcularSalario() { }
+
 
 
     }

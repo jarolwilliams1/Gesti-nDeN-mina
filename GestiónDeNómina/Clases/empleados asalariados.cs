@@ -20,7 +20,7 @@ namespace GestiónDeNómina.Clases
           
         }
 
-        public void DarSalarioFijo()
+        public override void CalcularSalario()
         {
             Console.WriteLine($"el salario de {Nombre + " " + Apellido} semanal es de: {SalarioFijo}");
 

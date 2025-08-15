@@ -19,7 +19,7 @@ namespace GestiónDeNómina.Clases
             ID = id;
             CantidadEnVentas = cantidadenventas;
         }
-        public void CalcularSalarioPorComision() {
+        public override void CalcularSalario() {
 
             double Porcentaje = CantidadEnVentas * 0.35;
             Console.WriteLine($"el salario de {Nombre + " " + Apellido} con una porcentaje de sus ventas del 35% es de: {Porcentaje}");
